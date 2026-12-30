@@ -1,0 +1,7 @@
+voc_primary_theme,voc_primary_theme_label,voc_owner_role,comment_orders,avg_review_score,sla_breach_pct,gmv_at_risk_brl,share_of_comments_pct,share_of_gmv_at_risk_pct
+delivery_delay_logistics,Delivery Delay / Carrier / Not Delivered,Supervisor - After Sales,1859,1.25,0.0,414029.43,28.93,32.3
+general_unclassified,General / Unclassified Comment,General Complaint / Unclassified,1705,1.31,0.0,306068.04,26.53,23.88
+wrong_missing_incomplete,Wrong / Missing / Incomplete Item,Supervisor - Care,1129,1.2,0.0,262217.83,17.57,20.46
+expectation_quality_mismatch,Quality / Listing Expectation Mismatch,Supervisor - Sales,642,1.26,0.0,92253.25,9.99,7.2
+defective_damaged_product,Defective / Damaged / Broken Product,Supervisor - Care,583,1.23,0.0,99698.93,9.07,7.78
+returns_refund_communication,Refund / Return / Cancellation / Support,Supervisor - After Sales,508,1.16,0.0,107623.18,7.91,8.4

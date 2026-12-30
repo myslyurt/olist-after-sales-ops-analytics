@@ -1,0 +1,26 @@
+# Environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Raw & processed data (large files)
+data/raw/*.csv
+data/raw/*.zip
+data/processed/*.parquet
+data/processed/*.joblib
+data/processed/*.pkl
+
+# Local working notes / prompt guide (excluded from repo)
+antigravity.md
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS & Editor
+.DS_Store
+.vscode/
+.idea/
+*.log
